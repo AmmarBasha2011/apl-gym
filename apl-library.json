@@ -1,0 +1,20 @@
+{
+  "name": "gym",
+  "package": "gym",
+  "version": "1.0.0",
+  "title": "مكتبة gym — مكتبة gym للغة APL للغة APL",
+  "description": "مكتبة gym للغة APL. كلمات عربية للغة APL تلف حزمة gym.",
+  "entry": "gym_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gym"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gym"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gym"
+}
